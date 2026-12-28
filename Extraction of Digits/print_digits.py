@@ -1,3 +1,4 @@
+"""Q: Print all the digits separately number of digit in a given number"""
 x = int(input("Enter a number: "))
 print("The digits in the number are:")
 num = x

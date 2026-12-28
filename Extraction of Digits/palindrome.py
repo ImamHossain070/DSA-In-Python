@@ -11,3 +11,5 @@ while num > 0:
     num //= 10
 
 print(f"{"The number is a palindrome" if n == result else "The number is not a palindrome"}")
+
+# tc is O(log10(num)), sc O(1)
