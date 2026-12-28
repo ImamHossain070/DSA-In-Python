@@ -4,3 +4,5 @@ num = x
 while num > 0:
     print(num%10,end=" ")
     num = num // 10
+
+# TC will be O(log10(num)) and SC will be O(1)
